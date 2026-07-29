@@ -1,0 +1,64 @@
+# ==========================================
+# Executables & Compiled Binaries
+# ==========================================
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+QueueCraft
+QueueCraft.exe
+
+# ==========================================
+# Build Directories & CMake Output
+# ==========================================
+build/
+bin/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# ==========================================
+# Qt / UI Build Artifacts (if Qt is used)
+# ==========================================
+*.ui.h
+ui_*.h
+moc_*.cpp
+qrc_*.cpp
+*.qmlc
+*.jsc
+.qmake.stash
+
+# ==========================================
+# IDE & Code Editor Files
+# ==========================================
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Qt Creator
+*.user
+*.user.*
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+Thumbs.db
